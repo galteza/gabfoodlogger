@@ -59,7 +59,7 @@ export default function MacroChart({ targets, consumed }: MacroChartProps) {
         
         <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
           <span className="text-2xl font-black text-zinc-900 dark:text-white">
-            {Math.max(0, targets.calories - consumed.calories).toFixed(0)}
+            {(targets.calories - consumed.calories).toFixed(0)}
           </span>
           <span className="text-xs text-zinc-500 font-medium uppercase tracking-wider">Cals Left</span>
         </div>
