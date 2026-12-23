@@ -1,3 +1,22 @@
+# Gab's Food Logger
+
+## Project Objective
+
+Wanted to create my own food logger that's FREE and stripped of unnecessary features found in various mainstream loggers.
+
+The following features may be found in this project:
+1. Daily macro estimation based on scientifically backed TDEE estimation formulae (e.g., Mifflin-St Jeor, Katch-McArdle)
+2. Simplified view (dashboard) of the big-3 macros (protein, carbs, fats)
+3. Ask AI what to eat based on macros left on the dashboard for today
+4. Logging made easy!
+   - Search user-made food database for past-saved foods
+   - Quick add for manual adding of macros
+   - Scan barcode to search OpenFoodFacts (https://world.openfoodfacts.org) for macros
+   - Scan nutrition facts label (for multi-language support)
+   - Ask AI to give macros based on a user-inputted description of food
+
+# Next.js Deployment
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
